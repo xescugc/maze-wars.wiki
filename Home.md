@@ -1,1 +1,1 @@
-Welcome to the maze-wars wiki!
+* Game Design Document (GDD)
