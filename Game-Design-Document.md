@@ -14,7 +14,7 @@ Build a maze of towers to protect yourself from enemy units and send units yours
 
 * Join Game (Custom Lobby or Global Lobby), Play Game, Rewards (TBD)
 * [WIP] Ranked Games
-* [WIP] Alliances/Guilds
+* [WIP] Guilds
 
 ## Player motivation and progression
 
@@ -34,7 +34,8 @@ Build a maze of towers to protect yourself from enemy units and send units yours
   * Place Towers
   * Update Units
   * Update Towers
-* [WIP] Alliances/Guilds
+
+* [WIP] Guilds
   
 
 # Content
