@@ -8,25 +8,32 @@ Build a maze of towers to protect yourself from enemy units and send units yours
 
 * 2D Game
 * Player vs Player (PvP)
-* Build Towers and send Units
+* Build a Maze
+* Send Units
 
 ## Game loops
 
 * Join Game (Custom Lobby or Global Lobby), Play Game, Rewards (TBD)
-* [WIP] Ranked Games
-* [WIP] Guilds
+* [TBD] Ranked Games
+* [TBD] Guilds
+* [TBD] Daily tasks
 
 ## Player motivation and progression
 
 **NOTE**: Find a way to reward the user after a Game, Ranked games is MMR but others should also give something.
 
 * MMR when playing Ranked
+* [TBD] Unit progression on use as reward of games. Unit talents.
+* [TBD] XP to lvl up and use on a base relent tree 
+* [TBD] Chests that could give cards you would use to improve specific things. Maximum X cards could be selected to use
 
 # Features
 
 * Lobby
   * Play Game
+  * [WIP] Ranked Game
   * [WIP] Create/Join Custom Lobby
+  * [TBD] Campaign (PvE)
 
 * Game
   * Gold/Income
@@ -34,8 +41,11 @@ Build a maze of towers to protect yourself from enemy units and send units yours
   * Place Towers
   * Update Units
   * Update Towers
+  * Players Stats
 
-* [WIP] Guilds
+* [TBD] Guilds
+  * [TBD] Guild Wars (PvP)
+  * [TBD] Guild Bosses (PvE)
   
 
 # Content
