@@ -24,6 +24,7 @@ Build a maze of towers to protect yourself from enemy units and send units yours
 
 * MMR when playing Ranked
 * [TBD] Unit progression on use as reward of games. Unit talents.
+* [TBD] Tower progression.
 * [TBD] XP to lvl up and use on a base relent tree 
 * [TBD] Chests that could give cards you would use to improve specific things. Maximum X cards could be selected to use
 
