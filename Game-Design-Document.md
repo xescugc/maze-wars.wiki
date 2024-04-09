@@ -31,7 +31,7 @@ Build a maze of towers to protect yourself from enemy units and send units yours
 # Features
 
 * Lobby
-  * Play Game
+  * [Play Game](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Lobby-Play-%7C-Game)
   * [WIP] Ranked Game
   * [WIP] Create/Join Custom Lobby
   * [TBD] Campaign (PvE)
