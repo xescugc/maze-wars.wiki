@@ -37,7 +37,7 @@ Build a maze of towers to protect yourself from enemy units and send units yours
   * [TBD] Campaign (PvE)
 
 * Game
-  * Gold and Income
+  * [Gold and Income](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Gold-and-Income)
   * Send Units
   * Place Towers
   * Update Units
