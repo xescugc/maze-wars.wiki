@@ -82,6 +82,8 @@ Units move in different environments, for now only 2 defined:
 
 The unit will appear on the top part of the next Line and move down.
 
+Auras should be visible to the units there are affected by in a way that does not make it to obstructing to the view.
+
 ## Sound Effects
 
 N/A
