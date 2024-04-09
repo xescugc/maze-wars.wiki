@@ -61,6 +61,23 @@ Units will appear on the next line and follow the shortest path to the end of th
 
 Units only move Up, Down, Left and Right, there are no diagonal moves.
 
+The abilities of the Units are still TBD but this can be the some of them:
+* Auras
+  * Speed
+  * Armor
+  * Health
+  * Health regenerate
+* Stats
+  * Shield
+  * Speed
+  * Armor
+  * Health
+  * Health regenerate
+
+Units move in different environments, for now only 2 defined:
+* Terrestrial: Move by ground and follow the maze and can be attacked by any tower type
+* Aerial: Move by air and cannot be blocked, those move straight down and can only be attacked by range towers.
+
 ## Visuals
 
 The unit will appear on the top part of the next Line and move down.
