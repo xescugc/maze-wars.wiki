@@ -94,7 +94,9 @@ N/A
 * What other features might interact with this one, and in what ways?
 -->
 
-Unit pathing is challenging and costly for the server so it has to be optimized to not be a blocking point
+Unit pathing is challenging and costly for the server so it has to be optimized to not be a blocking point.
+
+Units are connected to the Unit Updates which allows for the units to become stronger and enables the abilities they have.
 
 # Side Effects
 <!--
