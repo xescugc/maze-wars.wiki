@@ -4,11 +4,20 @@
 * How will it make the final experience better for the player?
 -->
 
+Guild and Income are one of the gameplay pillars.
+
+Guild is needed to send units, build towers and update both of those. 
+
+Income is the amount of gold the user will recurve every 15s, which is the income timer.
+
 # Goals
 <!--
 * A quick bullet point list of the values that are driving this feature
 * Make these measurable and relevant
 -->
+
+* Every 15s the user should revive the accumulated income in gold.
+* Gold should be able to be expended in the game without ever being negative. 
 
 # High Level Summary
 <!--
@@ -16,6 +25,14 @@
 * What kind of work needs to be done to complete this feature?
 * Give just enough detail to provoke curiosity, without worrying about specifics
 -->
+
+Income is gain by sending units, every unit has a different income value. Then when the unit is sent the income value is added to the total income of the player and every 15s that income is covered into Gold. 
+
+Guild is gain by killing units, every unit gives a different amount of gold, and ever 15s from the player income. 
+
+Players start with 25 income and 40 gold every game.
+
+To complete the feature income and guild need to work as described before 
 
 # Illustration
 <!--
