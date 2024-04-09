@@ -37,7 +37,7 @@ Build a maze of towers to protect yourself from enemy units and send units yours
   * [TBD] Campaign (PvE)
 
 * Game
-  * Gold/Income
+  * Gold and Income
   * Send Units
   * Place Towers
   * Update Units
