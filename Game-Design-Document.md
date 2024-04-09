@@ -43,10 +43,13 @@ Build a maze of towers to protect yourself from enemy units and send units yours
   * Update Units
   * Update Towers
   * Players Stats
+  * [TBD] Player Settings
 
 * [TBD] Guilds
   * [TBD] Guild Wars (PvP)
   * [TBD] Guild Bosses (PvE)
+
+* [TBD] User settings
   
 
 # Content
