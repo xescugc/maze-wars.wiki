@@ -30,7 +30,9 @@ Income is gain by sending units, every unit has a different income value. Then w
 
 Guild is gain by killing units, every unit gives a different amount of gold, and ever 15s from the player income. 
 
-Players start with 25 income and 40 gold every game.
+Player starts with 25 income and 40 gold every game.
+
+Player will see this values at all time
 
 To complete the feature income and guild need to work as described before 
 
@@ -59,11 +61,19 @@ To complete the feature income and guild need to work as described before
 
 ## Controls
 
+N/A
+
 ## Mechanics
+
+N/A
 
 ## Visuals
 
+On the top right on the state
+
 ## Sound Effects
+
+N/A
 
 # Challenges & Connections
 <!--
@@ -71,10 +81,17 @@ To complete the feature income and guild need to work as described before
 * What other features might interact with this one, and in what ways?
 -->
 
+Connected to: 
+* Placing towers: Spend gold 
+* Sending units: Spend gold and and income
+* Updating units/towers: Spends gold
+
 # Side Effects
 <!--
 What are your general rules for resolving conflicts with other features? (For example, “player movement input should take priority over movement caused by this feature”)
 -->
+
+N/A
 
 # Integration
 <!--
