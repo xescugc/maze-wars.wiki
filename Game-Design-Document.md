@@ -37,13 +37,13 @@ Build a maze of towers to protect yourself from enemy units and send units yours
   * [TBD] Campaign (PvE)
 
 * Game
-  * HUD
+  * [HUD](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-HUD)
   * [Lives](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Lives)
   * [Gold and Income](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Gold-and-Income)
   * [Send Units](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Send-Units)
   * [Place Towers](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Place-Towers)
-  * Update Units
-  * Update Towers
+  * [Update Units](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Update-Units)
+  * [Update Towers](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Update-Towers)
   * Players Stats
   * [TBD] Player Settings
 
