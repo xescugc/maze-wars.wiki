@@ -1,1 +1,1 @@
-* Game Design Document (GDD)
+* [Game Design Document (GDD)](https://github.com/xescugc/maze-wars/wiki/Game-Design-Document)
