@@ -25,8 +25,8 @@ Build a maze of towers to protect yourself from enemy units and send units yours
 * MMR when playing Ranked
 * [TBD] Unit progression on use as reward of games. Unit talents.
 * [TBD] Tower progression.
-* [TBD] XP to lvl up and use on a base relent tree 
-* [TBD] Chests that could give cards you would use to improve specific things. Maximum X cards could be selected to use
+* [TBD] XP to lvl up and use on a base talent tree
+* [TBD] Chests that could give Runes you would use to improve specific things. Maximum X Runes could be selected to use
 
 # Features
 
@@ -44,14 +44,16 @@ Build a maze of towers to protect yourself from enemy units and send units yours
   * [Place Towers](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Place-Towers)
   * [Update Units](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Update-Units)
   * [Update Towers](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Update-Towers)
-  * Players Stats
+  * [Players Stats](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Game-%7C-Players-Stats)
   * [TBD] Player Settings
 
 * [TBD] Guilds
-  * [TBD] Guild Wars (PvP)
-  * [TBD] Guild Bosses (PvE)
+  * [TBD] [Guild Wars (PvP)](https://github.com/xescugc/maze-wars/wiki/Guilds-%7C-Guild-Wars-PvP)
+  * [TBD] [Guild Bosses (PvE)](https://github.com/xescugc/maze-wars/wiki/Guilds-%7C-Guild-Bosses-PvE)
+
+* [TBD] [Rewards](https://github.com/xescugc/maze-wars/wiki/Features-%7C-Rewards)
+* [TBD] Runes
 
 * [TBD] User settings
-  
 
 # Content
